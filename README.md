@@ -22,8 +22,6 @@
 
 正文在 **[工作提示词.md](工作提示词.md)**，每段都能直接复制。
 
-> 这个仓库只放工作提示词；OpenClash 分流规则在另一个仓库（[ApeElders/router-rules](https://github.com/ApeElders/router-rules)）。
-> 许可：**完全公开，商用私用都行**（[LICENSE](LICENSE)）。
 
 ## 想省事：把下面这段丢给你的 AI
 
